@@ -9,3 +9,18 @@ _site/
 vendor/
 Gemfile
 Gemfile.lock
+
+# Security research — keep out of the public blog repo
+asb-analysis/
+aosp-a16/
+workspace/
+
+# Editor and build scratch
+*.swp
+*.swo
+*~
+.jekyll-cache/
+.DS_Store
+
+# Local-only Jekyll excludes
+_config.local.yml
